@@ -22,6 +22,10 @@ Summary: [to do]
 
 * Resizeable text
 
-* Strong contrast
+* Strong contrast (dark text on white background)
 
 ## Things we could implement re: accessibility (i.e. things we would have to change or make more consistent)
+
+* Use of bold for emphasis (rather than italics or underline)
+
+* Metatext on images/links
