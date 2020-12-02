@@ -1,0 +1,1 @@
+A place to share/keep track of any bits of code we use for the site that were in some way hard to figure out and/or otherwise not part of the basic "intro to markdown" documentation.
