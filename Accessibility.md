@@ -1,5 +1,23 @@
 An ongoing document where we can brainstorm/suggest ideas for web accessibility of the site (and eventually turn it into a set of standards we're using going forward).
 
+## LGCU Page Guidelines
+
+* Links and images should have alt text
+
+* Use headers, rather than manually increasing text size
+
+* Use bold for emphasis, rather than italics or underline
+
+* Avoid colourful text, low contrast text and/or images
+
+* Avoid presenting information solely visually, including through colour contrast
+
+* Use descriptive links (e.g. "You can find information about unicorns on **the City of Toronto's fantastical creatures page**." rather than "You can find information about unicorns **here**.")
+
+* Make sure all text is resizeable, use easily readable fonts
+
+* Strong contrast (dark text on white background)
+
 ## Accessibility Standards (Ontario)
 
 * [How to make websites accessible](https://www.ontario.ca/page/how-make-websites-accessible "Ontario government page on website accessibility")
@@ -17,15 +35,3 @@ Summary: [to do]
 ## Tools for Testing Accessibility
 
 * [Top 25 Awesome Accessibility Testing Tools for Websites](https://dynomapper.com/blog/27-accessibility-testing/246-top-25-awesome-accessibility-testing-tools-for-websites "Top 25 Awesome Accessibility Testing Tools for Websites")
-
-## Things we're already doing re: accessibility (i.e. that we could formalize as 'standards' without changes)
-
-* Resizeable text
-
-* Strong contrast (dark text on white background)
-
-## Things we could implement re: accessibility (i.e. things we would have to change or make more consistent)
-
-* Use of bold for emphasis (rather than italics or underline)
-
-* Metatext on images/links
