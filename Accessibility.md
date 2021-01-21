@@ -1,4 +1,6 @@
-An ongoing document where we can brainstorm/suggest ideas for web accessibility of the site (and eventually turn it into a set of standards we're using going forward).
+The current agreed upon site guidelines for maintaining accessibility, as well as information about government recommendations on webpage accessibility, and ways of checking the accessibility of a site. Also a place to suggest new broad guidelines for increasing accessibility.
+
+Specific accessibility issues (i.e. places where the current site is not accessibile or not conforming to the guidelines yet) can be reported using [the LGCU Website issues form](https://gitreports.com/issue/uoft-lgcu/uoft-lgcu.github.io "The LGCU Website issues form"), so they can be noticed/fixed in a timely manner.
 
 ## LGCU Page Guidelines
 
