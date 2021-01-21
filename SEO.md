@@ -1,0 +1,1 @@
+To be updated: a description of the SEO functions in place for the site currently, and how to update them.
