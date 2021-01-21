@@ -18,6 +18,12 @@ Insert some links to basic how-to guides on: Kramdown/Markdown, Jekyll, Github p
 
 (How to regularly update things - either a list of where all these things are throughout the site, or which 'master' page keeps track of all the updateable information -- and how to reference that 'master' page when creating new material)
 
+## Specific to the LGCU Site
+
+(Link to the style/accessibility guidelines page of this wiki)
+
+(Other general plans/decisions, e.g. the decision to keep links redundant by copying them to the main link page)
+
 ## Oh No! What Have I Done? (Troubleshooting)
 
 (Any common/recurring issues we've noticed specific to this site, easy ways to break things, and how we fixed it)
