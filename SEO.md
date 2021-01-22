@@ -16,7 +16,7 @@ This file is located in the root directory of the website, and suggests which pa
 
 A complete robots.txt file minimally consists of two lines, of the form:
 
-User-agent: [user-agent name]
+User-agent: [user-agent name]\
 Disallow: [URL string not to be crawled]
 
 A user-agent (i.e. that search engine's crawler) will only obey the commands directly under its specific user-agent call out. In this way, different search engines can be given separate instructions.
