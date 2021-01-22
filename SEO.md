@@ -35,7 +35,7 @@ A sitemap is an XML file where you list the URLs of the pages in the site. It ca
 
 Additional information can also be included (such as the relative priority of pages, and when a page was last updated), but not all search engines pay attention to that info.
 
-To change: add new pages or remove pages you don't want crawled. Each link consists of a <url> tag and the <loc> tag contained within it. Do not mess with the <urlset> tag or the <xml> tag unless you know what you're doing.
+To change: add new pages or remove pages you don't want crawled. Each link consists of a \<url> tag and the '<loc>' tag contained within it. Do not mess with the <urlset> tag or the <xml> tag unless you know what you're doing.
 
 ### Structure of the file
 
