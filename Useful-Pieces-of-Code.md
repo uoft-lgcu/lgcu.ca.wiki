@@ -2,7 +2,7 @@ A place to share/keep track of any bits of code we use for the site that were in
 
 ### Acronyms
 
-To create an acronym pop-up, where hovering over an incidence of that acronym on the page results in a pop-up of the explanation.
+To create an acronym pop-up, where hovering over an incidence of that acronym on the page results in a pop-up of the explanation. The following code is placed at the end of the page, and the pop-ups will be automatically generated for all preceding incidences of the acronym.
 
 > *[ACRONYM]: Explanation of what the acronym is
 
