@@ -26,15 +26,19 @@ Due to high levels of turnover, names of LGCU members have to be changed regular
 
 Instead of writing a person's name directly, write in {{site.data.members.role}}, where 'role' is the variable name of the person that needs to be referenced (e.g. the executive role, the committee contact person, etc.).
 
+In order to produce the person's name as a hyperlink which leads to their contact information page on the department website (along with appropriate link metatext), use the following code (with 'role' replaced by the variable name):
+
+> [{{site.data.members.role}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.role | slugify}} "Department directory entry for {{site.data.members.role}}")
+
+**Note:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
+
 #### Updating the list
 
-In the '_data' folder, there is a file called 'members.yml'; inside this file is a list of variable names followed by the name of the person fulfilling the role in question. The syntax is 'role: Firstname Lastname'. To update, replace the existing names with the appropriate LGCU member (roles usually change at the LGCU annual general meeting in the Fall, with some roles changing at the mid-year meeting in the Spring, the secretary should have access to the committee membership list after the meeting, even if the minutes have not been released yet); **do not** modify the variable name (e.g. 'role'), since this will break the link in every page that references that variable, so that people's names don't appear.
+In the '_data' folder, there is a file called 'members.yml'; inside this file is a list of variable names followed by the name of the person fulfilling the role in question. The syntax is 'role: "Firstname Lastname"'. To update, replace the existing names with the appropriate LGCU member (roles usually change at the LGCU annual general meeting in the Fall, with some roles changing at the mid-year meeting in the Spring, the secretary should have access to the committee membership list after the meeting, even if the minutes have not been released yet); **do not** modify the variable name (e.g. 'role'), since this will break the link in every page that references that variable, so that people's names don't appear.
 
 Add new roles as necessary by copying the same syntax.
 
-**Note:** At the current time of writing, I have not yet figured out how to get variable names to act as hyperlinks to individual members' contact information. Possible solutions to this problem are being investigated.
-
-**Note:** The actual list of names/variables across the site has not actually been updated fully, as of this writing. The wiki is currently describing the planned process for updating.
+**Note:** Make sure to place the person's name within quotation marks ("") as written above; this makes it a string, to which the string filter 'slugify' can be applied. If you do not store the variable as a string, it will still appear as text on the page, but the contact page links will not work.
 
 ## Specific to the LGCU Site
 
