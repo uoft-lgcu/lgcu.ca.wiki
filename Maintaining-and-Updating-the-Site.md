@@ -28,7 +28,7 @@ Instead of writing a person's name directly, write in {{site.data.members.role}}
 
 In order to produce the person's name as a hyperlink which leads to their contact information page on the department website (along with appropriate link metatext), use the following code (with 'role' replaced by the variable name):
 
-> [{{site.data.members.role}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.role | slugify}} "Department directory entry for {{site.data.members.role}}")
+> [{{site.data.members.role}}](https://www.linguis<a>tics.utoronto.ca/people/directories/graduate-students/{{site.data.members.role | slugify}} "Department directory entry for {{site.data.members.role}}")
 
 **Note:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
 
