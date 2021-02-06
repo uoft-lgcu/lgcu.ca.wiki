@@ -30,6 +30,8 @@ In order to produce the person's name as a hyperlink which leads to their contac
 
 > [{{site.data.members.role}}](htt<a>ps://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.role | slugify}} "Department directory entry for {{site.data.members.role}}")
 
+> {% if site.data.members.role.fullname %}[{{site.data.members.role.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.role.fullname | slugify}} "Department directory entry for {{site.data.members.role.name}}"){% else %}[{{site.data.members.role}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.role | slugify}} "Department directory entry for {{site.data.members.role}}"){% endif %}
+
 **Note:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
 
 #### Updating the list
