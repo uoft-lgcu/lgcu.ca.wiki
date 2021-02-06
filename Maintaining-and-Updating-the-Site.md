@@ -28,7 +28,7 @@ Instead of writing a person's name directly, write in {{site.data.members.role}}
 
 In order to produce the person's name as a hyperlink which leads to their contact information page on the department website (along with appropriate link metatext), use the following code (with 'ROLE' replaced by the variable name):
 
-> {% if site.data.members.ROLE.fullname %}[{{site.data.members.ROLE.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.ROLE.fullname | slugify}} "Department directory entry for {{site.data.members.ROLE.name}}"){% else %}[{{site.data.members.ROLE}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.ROLE| slugify}} "Department directory entry for {{site.data.members.ROLE}}"){% endif %}
+> {% if site.data.members.ROLE.fullname %}[{{site.data.members.ROLE.name}}](ht<a>tps://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.ROLE.fullname | slugify}} "Department directory entry for {{site.data.members.ROLE.name}}"){% else %}[{{site.data.members.ROLE}}](ht<a>tps://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.ROLE| slugify}} "Department directory entry for {{site.data.members.ROLE}}"){% endif %}
 
 **Note:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
 
