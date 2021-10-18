@@ -3,7 +3,7 @@
 - The syntax for editing Markdown files (extension `.md`) is [Kramdown](https://kramdown.gettalong.org/syntax.html).
 - The syntax for the files in `_data` (extension `.yml`) is [YAML](https://yaml.org/).
 - The site is hosted and built using [GitHub Pages](https://docs.github.com/en/pages).
-- The software used to build the site (which is done automatically by GitHub Pages) is [Jekyll](http://jekyllrb.com/). If you are so inclined and have cloned the site locally, you can install Jekyll on your machine and build the site locally for testing but this should not be necessary unless you are making major changes.
+- The software used to build the site (which is done automatically by GitHub Pages) is [Jekyll](http://jekyllrb.com/). If you are so inclined and have cloned the site locally, you can install Jekyll on your machine and build the site locally for testing but if you are not comfortable doing this, it should not be necessary unless you are making major changes.
 - In general, if you aren't sure how to do something, check an existing page that does that, or ask for help.
 
 ## Creating a New Page
