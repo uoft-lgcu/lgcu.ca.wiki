@@ -22,10 +22,14 @@ exclude: false
 `layout: page` means format the page using the default 'page' layout.
 `title` determines the name displayed at the top of the page and in the navigation bar.
 `permalink` determines the URL (this page would be found at `lgcu.ca/mynewpage`).
-`modified` is optional, and if specified prints the last-modified date in the page footer. Useful if information on the page may go out of date.
+`modified` is an optional date in [ISO 8601 format](https://en.wikipedia.org/wiki/ISO_8601), and if specified prints the given date as the last-modified date in the page footer. Useful if information on the page may go out of date.
 `exclude` is optional; if set to `true` the page will not be displayed in the navigation bar. If not specified, it will be `false` by default.
 
 3. Enter your content using the appropriate syntax.
+
+## Editing an existing page
+
+Simply edit the existing file to add/remove/change whatever content you like. If the preamble at the top of the file includes a last modified date (explained in the previous section), make sure to update it. If there is no last modified date and you think it would be useful for the reader to know when the page was last updated, you can also add it.
 
 ## Regular Updates
 
