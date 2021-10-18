@@ -13,8 +13,9 @@ To create an automatically numbered footnote in the text; when clicked, the numb
 ```
 [^footnotename]
 
-[^footnotename]: This is the text of the footnote. The first footnotename reference goes in-text where you want the number to appear, the second can be placed anywhere following the first reference (its position in the file does not affect the placement of the footnote on the final page).
+[^footnotename]: This is the text of the footnote.
 ```
+The first `footnotename` reference (without the colon and footnote text) goes in-text where you want the number to appear, the second (with the colon and footnote text) can be placed anywhere following the first reference (its position in the file does not affect the placement of the footnote on the final page).
 
 ### Table of Contents
 
