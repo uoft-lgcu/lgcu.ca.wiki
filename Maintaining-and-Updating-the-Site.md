@@ -40,6 +40,8 @@ When writing Markdown, to link to another page on the site, you can either:
 
 Option 2 is more verbose, but is more robust in the event that the domain name changes or the public URL of the page changes. If we change the permalink of `page.md` from `/page/` to `/page-2/`, option 1 will stop working and will have to be updated, but option 2 will automatically change to link to the correct location. Similarly, if we change our site's domain name from `lgcu.ca` to `lgcu.pizza`, option 1 will stop working but option 2 will automatically change to use the correct domain name.
 
+The other benefit of option 2 is that it will return an error if you link to a file that does not exist, and the site will not build. With option 1 you can write a broken link and not know it until a user tells you; with option 2 you will see that the site failed to build and can then fix your mistake.
+
 ## Regular Updates
 
 The following content may need to be updated regularly:
