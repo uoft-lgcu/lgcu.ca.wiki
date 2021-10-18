@@ -2,7 +2,7 @@ This page describes the Search Engine Optimization (SEO) currently in place on t
 
 ## Seeing what's been indexed already
 
-Typing "site:https<nolink>://uoft-lgcu.github.io/" into google allows you to search within the site in question. This will let you see a list of pages for the site that have been indexed by google.
+Typing "site:https<nolink>://lgcu.ca" into google allows you to search within the site in question. This will let you see a list of pages for the site that have been indexed by google.
 
 As of January 21st, 2021: Main page, Health, COVID-19, Committees, CUPE 3902, Books, and Events have all been indexed.
 
