@@ -75,7 +75,9 @@ In order to produce the person's name as a hyperlink which leads to their contac
 [{{site.data.members.ROLE.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.ROLE.fullname | slugify}} "Department directory entry for {{site.data.members.ROLE.name}}")
 ```
 
-**Note:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
+**Note 1**: In this previous example, and all of the examples that follow, we assume you are referring to a graduate student (and thus link to <https://www.linguistics.utoronto.ca/people/directories/graduate-students/blablabla>). If you are referring to faculty or staff, you will need to edit the link accordingly.
+
+**Note 2:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
 
 ##### Referring to multiple committee members
 
