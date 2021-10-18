@@ -99,8 +99,6 @@ The catalogue and other materials related to the library are maintained by the [
 
 Accessibility is very important; for resources and instructions see the [[Accessibility]] page of this wiki.
 
-(Other general plans/decisions, e.g. the decision to keep links redundant by copying them to the main link page)
-
 ## Oh No! What Have I Done? (Troubleshooting)
 
 To avoid making errors in the first place, edit carefully and use the resources above, and existing pages, as reference. If something you did broke the site or the page you are editing, and you can't figure out why, go to the [list of 'commits' (revisions)](https://github.com/uoft-lgcu/lgcu.ca/commits/main). When viewing this list:
