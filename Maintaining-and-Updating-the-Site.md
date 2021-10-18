@@ -92,18 +92,18 @@ In most cases it is best to just refer to the contactperson (who should always b
 The catalogue and other materials related to the library are maintained by the [LGCU Library Committee]({{site.base_url}}{% link committees.md%}#library-committee "LGCU Committees Page section on the Library Committee"); contact [{{contact.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{contact.fullname | slugify}} "Department directory entry for {{contact.name}}") for more information, or for help with using the library.
 ```
 
-## Specific to the LGCU Site
+## Accessibility
 
-**TODO**
-
-(Link to the style/accessibility guidelines page of this wiki)
+Accessibility is very important; for resources and instructions see the [[Accessibility]] page of this wiki.
 
 (Other general plans/decisions, e.g. the decision to keep links redundant by copying them to the main link page)
 
 ## Oh No! What Have I Done? (Troubleshooting)
 
-**TODO**
+To avoid making errors in the first place, edit carefully and use the resources above, and existing pages, as reference. If something you did broke the site or the page you are editing, and you can't figure out why, go to the [list of 'commits' (revisions)](https://github.com/uoft-lgcu/lgcu.ca/commits/main). When viewing this list:
 
-(Any common/recurring issues we've noticed specific to this site, easy ways to break things, and how we fixed it)
+- If your change caused the site to fail to build, there will be a red 'x' next to it in the list of commits. You can click on this 'x' and then click 'details' to view the error message. 
+- If the site was still built successfully, there will be a green checkmark next to it.
+- To see exactly what was changed in a particular commit, click on the link to it. You can use this as a reference to try again, or just undo your change entirely.
 
-(Link to any troubleshooting resources we've found? or suggestions of where to go searching for a fix?)
+If you are using `git` on the command line, you can use the [`git revert` command](https://git-scm.com/docs/git-revert) to roll back to a previous commit.
