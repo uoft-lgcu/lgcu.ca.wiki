@@ -2,59 +2,109 @@ To be added: documentation on how to maintain and update the current github webs
 
 ## Basic Resources
 
-Insert some links to basic how-to guides on: Kramdown/Markdown, Jekyll, Github pages, etc. (Future committee members may not have background in these, but there's no need to reinvent the wheel)
+- The syntax for editing Markdown files (extension `.md`) is [Kramdown](https://kramdown.gettalong.org/syntax.html).
+- The site is hosted and built using [GitHub Pages](https://docs.github.com/en/pages)
+- The software used to build the site (which is done automatically by GitHub Pages) is [Jekyll](http://jekyllrb.com/). If you are so inclined and have cloned the site locally, you can install Jekyll on your machine and build the site locally for testing but this should not be necessary unless you are making major changes.
+- In general, if you aren't sure how to do something, check an existing page that does that, or ask for help.
 
 ## Creating a New Page
 
-(How to create a new page, what is obligatory, how to determine where it shows up in the navigation)
+1. Create a new file (`.html` or `.md` both work, but the latter is preferred for ease of editing)
+2. Add a preamble to the top of the file, as follows:
+```
+---
+layout: page
+title: My New Page
+permalink: /mynewpage/
+modified: 2021-03-14
+exclude: false
+---
+```
+`layout: page` means format the page using the default 'page' layout.
+`title` determines the name displayed at the top of the page and in the navigation bar.
+`permalink` determines the URL (this page would be found at `lgcu.ca/mynewpage`).
+`modified` is optional, and if specified prints the last-modified date in the page footer. Useful if information on the page may go out of date.
+`exclude` is optional; if set to `true` the page will not be displayed in the navigation bar. If not specified, it will be `false` by default.
 
-## Changing an Old Page
-
-(How to change an old page)
+3. Enter your content using the appropriate syntax.
 
 ## Regular Updates
 
-(What needs to be updated regularly: peoples' names/committees, links if broken, temporary information like stuff about covid guidelines)
+The following content may need to be updated regularly:
 
-(How to regularly update things - either a list of where all these things are throughout the site, or which 'master' page keeps track of all the updateable information -- and how to reference that 'master' page when creating new material)
+- temporary information, e.g. COVID guidelines, upcoming events
+- position and committee data files (see "Updating Names" below)
+- links if broken
 
 ### Updating Names
 
 Due to high levels of turnover, names of LGCU members have to be changed regularly on the website, as roles and committee memberships change. For efficiency, this is primarily done through variables. In essence: the webpages themselves should reference the variable name (e.g. 'secretary') and then the variable names refer to the person who is currently fulfilling that role (e.g. 'Vorpath Dubelgrok').
 
-#### When writing markdown
+#### Editing the variables
 
-Instead of writing a person's name directly, write in {{site.data.members.ROLE.name}}, where 'ROLE' is the variable name of the person that needs to be referenced (e.g. the executive role, the committee contact person, etc.). Each role usually needs to be followed by a number, as most roles can be filled by more than one person.
+In the '_data' folder, there are a number of YAML files (extension `.yml`); inside each of these file is a list of variable names followed by the name of the person fulfilling the role in question. For example, LGCU committee positions are in `_data/committees.yml`, relevant faculty members are in `_data/faculty.yml`, people who run various listservs are in `listservs.yml`, and so on.
 
-In order to produce the person's name as a hyperlink which leads to their contact information page on the department website (along with appropriate link metatext), use the following code (with 'ROLE' replaced by the variable name):
+The syntax for most roles is as follows:
 
-> [{{site.data.members.ROLE.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.ROLE.fullname | slugify}} "Department directory entry for {{site.data.members.ROLE.name}}")
+```
+role:
+   name: "Preferred Name"
+   fullname: "Departmentwebsite Name"
+```
 
-**Note:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
-
-#### Updating the list
-
-In the '_data' folder, there is a file called 'members.yml'; inside this file is a list of variable names followed by the name of the person fulfilling the role in question.
-
-The syntax for a role is as follows:
-
-> role:
->    name: "Preferred Name"
->    fullname: "Departmentwebsite Name"
-
-The 'name:' category is filled by the individual's preferred name (this is what will appear in text and metatext on the LGCU website). The 'fullname:' category is filled by the individua's name as it appears on the Linguistics Department website (this is what will be used to derive the link to the individual's contact information page on the department website). If the preferred name is what appears on the department website, write the same name in both categories.
+The 'name:' category is filled by the individual's preferred name (this is what will appear in text and metatext on the LGCU website). The 'fullname:' category is filled by the individual's name as it appears on the Linguistics Department website (this is what will be used to derive the link to the individual's contact information page on the department website). If the preferred name is what appears on the department website, write the same name in both categories.
 
 To update, replace the existing names with the appropriate LGCU member (roles usually change at the LGCU annual general meeting in the Fall, with some roles changing at the mid-year meeting in the Spring, the secretary should have access to the committee membership list after the meeting, even if the minutes have not been released yet); **do not** modify the variable name (e.g. 'role'), since this will break the link in every page that references that variable, so that people's names don't appear.
 
 **Note:** Make sure to place the person's name within quotation marks ("") as written above; this makes it a string, to which the string filter 'slugify' can be applied. If you do not store the variable as a string, it will still appear as text on the page, but the contact page links will not work.
 
+#### Referring to people when writing markdown
+
+##### Referring to positions with a single entry
+
+Some committees/positions, such as the secretary position, have a single entry in `_data`, as follows:
+```
+secretary:
+  name: "Wug Wugson"
+  fullname: "Wugworth Wugson"
+```
+These individuals can be referred to directly by writing `{{site.data.FILE.ROLE.name}}`, where `FILE` is the file in `_data` that contains the position in question, with no extension (e.g. `committees` for `committees.yml`), and `ROLE` is the variable name of the person that needs to be referenced (e.g. the executive role, the committee contact person, etc.). For example, to refer to the secretary, you would write `{{site.data.committees.secretary.name}}`.
+
+In order to produce the person's name as a hyperlink which leads to their contact information page on the department website (along with appropriate link metatext), use the following code (with 'ROLE' replaced by the variable name):
+
+```
+[{{site.data.members.ROLE.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.ROLE.fullname | slugify}} "Department directory entry for {{site.data.members.ROLE.name}}")
+```
+
+**Note:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
+
+##### Referring to multiple committee members
+
+Many committees have multiple members. If you want to refer to them, you have two options. If you want to print all of them, like on the "committees" page, you can use a for loop, like so:
+
+```
+{% assign length = site.data.committees.aht.size %}
+{% for member in site.data.committees.aht %} {% if length == site.data.committees.aht.size %}\*{% endif %}{% assign length = length | minus: 1 %}[{{member.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{member.fullname | slugify}} "Department directory entry for {{member.name}}"){% if length != 0 %},{% endif %}{% endfor %}
+```
+
+In most cases it is best to just refer to the contactperson (who should always be the first person listed in the data file). You can extract that person's entry like so:
+
+```
+{%- assign contact = site.data.committees.library | first %}
+The catalogue and other materials related to the library are maintained by the [LGCU Library Committee]({{site.base_url}}{% link committees.md%}#library-committee "LGCU Committees Page section on the Library Committee"); contact [{{contact.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{contact.fullname | slugify}} "Department directory entry for {{contact.name}}") for more information, or for help with using the library.
+```
+
 ## Specific to the LGCU Site
+
+**TODO**
 
 (Link to the style/accessibility guidelines page of this wiki)
 
 (Other general plans/decisions, e.g. the decision to keep links redundant by copying them to the main link page)
 
 ## Oh No! What Have I Done? (Troubleshooting)
+
+**TODO**
 
 (Any common/recurring issues we've noticed specific to this site, easy ways to break things, and how we fixed it)
 
