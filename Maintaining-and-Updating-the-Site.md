@@ -1,5 +1,3 @@
-To be added: documentation on how to maintain and update the current github website.
-
 ## Basic Resources
 
 - The syntax for editing Markdown files (extension `.md`) is [Kramdown](https://kramdown.gettalong.org/syntax.html).
