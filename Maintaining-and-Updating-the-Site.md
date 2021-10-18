@@ -31,6 +31,15 @@ exclude: false
 
 Simply edit the existing file to add/remove/change whatever content you like. If the preamble at the top of the file includes a last modified date (explained in the previous section), make sure to update it. If there is no last modified date and you think it would be useful for the reader to know when the page was last updated, you can also add it.
 
+## Internal links
+
+When writing Markdown, to link to another page on the site, you can either:
+
+1. Write out the full URL, e.g. `[link](lgcu.ca/page)`
+2. Refer to the page based on its position in the repository, e.g. `[link]({{ site.base_url }}{% link pages/page.md %})`
+
+Option 2 is more verbose, but is more robust in the event that the domain name changes or the public URL of the page changes. If we change the permalink of `page.md` from `/page/` to `/page-2/`, option 1 will stop working and will have to be updated, but option 2 will automatically change to link to the correct location. Similarly, if we change our site's domain name from `lgcu.ca` to `lgcu.pizza`, option 1 will stop working but option 2 will automatically change to use the correct domain name.
+
 ## Regular Updates
 
 The following content may need to be updated regularly:
