@@ -1,1 +1,1 @@
-Welcome to the uoft-lgcu.github.io wiki!
+Welcome to the lgcu.ca wiki! See the sidebar to the right to find what you're looking for.
