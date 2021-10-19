@@ -25,3 +25,9 @@ To automatically generate a table of contents for a page, use the code below. Th
 * This bullet point can say anything, as it will be replaced by the Table of Contents
 {:toc}
 ```
+
+If you do not want a heading to appear in the table of contents, put `{:.no_toc}` on the line following the heading:
+```
+### This heading should not appear in the ToC
+{:.no_toc}
+```
