@@ -28,6 +28,10 @@ Specific accessibility issues (i.e. places where the current site is not accessi
 
 Summary: There are three sets of guidelines (WPAG 2.0, WPAG 2.1, WPAG 2.2). They are additive, so content that conforms to 2.1 also conforms to 2.0, but has additional guidelines too. WPAG 2.2 hasn't been published yet (scheduled to happen in 2021).
 
+## Other Accessibility Guidelines and Information
+
+* [Web Accessibility for Seizures and Physical Reactions(https://developer.mozilla.org/en-US/docs/Web/Accessibility/Seizure_disorders "Web Accessibility for Seizures and Physical Reactions")
+
 ## Universal Design
 
 * [The 7 Principles of Design](http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/ "The 7 Principles of Design")
