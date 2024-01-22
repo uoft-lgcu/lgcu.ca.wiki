@@ -87,7 +87,6 @@ LGCU members can be referred to, along with a link to their page on the departme
 {{ site.data.FILE.ROLE | lingsite }}
 ```
 `FILE` is the file in `_data` that contains the position in question, with no extension (e.g. `committees` for `committees.yml`). `ROLE` is the variable name of the person that needs to be referenced (e.g. the executive role, the committee contact person, etc.). For example, to refer to the secretary, you would write `{{ site.data.committees.secretary | lingsite }}`.
-```
 
 **Note**: This will not work for faculty/staff. These links are currently hardcoded manually.
 
