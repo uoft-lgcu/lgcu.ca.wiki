@@ -98,7 +98,7 @@ Many committees have multiple members. If you want to refer to them, you have tw
 {% assign length = site.data.committees.scs.size %}{% for member in site.data.committees.scs %} {% if length == site.data.committees.scs.size %}\*{% endif %}{% assign length = length | minus: 1 %}{{ site.data.committees.scs }}{% if length != 0 %}, {% endif %}{% endfor %}
 ```
 
-In most cases other than the committee it is best to just refer to the contactperson (who should always be the first person listed in the data file). You can refer to that person with the `first` filter, like so:
+In most cases other than the committees page, it is best to just refer to the contactperson (who should always be the first person listed in the data file). You can refer to that person with the `first` filter, like so:
 
 ```
 The website is maintained by the [website committee]({{site.base_url}}{% link committees.md%}#twpl-committee "LGCU Committees Page section on the website committee"); contact {{ site.committees.website | first | lingsite }}) for more information or to report an issue.
