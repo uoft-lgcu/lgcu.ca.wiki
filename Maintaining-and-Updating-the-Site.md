@@ -62,15 +62,13 @@ The syntax for most roles is as follows:
 
 ```
 role:
-   name: "Preferred Name"
-   fullname: "Departmentwebsite Name"
+   name: The Big Man Noam
+   dept_name: Noam Chomsky
 ```
 
-The 'name:' category is filled by the individual's preferred name (this is what will appear in text and metatext on the LGCU website). The 'fullname:' category is filled by the individual's name as it appears on the Linguistics Department website (this is what will be used to derive the link to the individual's contact information page on the department website). If the preferred name is what appears on the department website, write the same name in both categories.
+The 'name:' field is filled by the individual's preferred name (this is what will appear in text and metatext on the LGCU website). The 'dept_name:' field is filled by the individual's name as it appears on the Linguistics Department website (this is what will be used to derive the link to the individual's contact information page on the department website). If the preferred name is what appears on the department website, you can leave out the dept_name field.
 
 To update, replace the existing names with the appropriate LGCU member (roles usually change at the LGCU annual general meeting in the Fall, with some roles changing at the mid-year meeting in the Spring, the secretary should have access to the committee membership list after the meeting, even if the minutes have not been released yet); **do not** modify the variable name (e.g. 'role'), since this will break the link in every page that references that variable, so that people's names don't appear.
-
-**Note:** Make sure to place the person's name within quotation marks ("") as written above; this makes it a string, to which the string filter 'slugify' can be applied. If you do not store the variable as a string, it will still appear as text on the page, but the contact page links will not work.
 
 #### Referring to people when writing markdown
 
@@ -82,32 +80,29 @@ secretary:
   name: "Wug Wugson"
   fullname: "Wugworth Wugson"
 ```
-These individuals can be referred to directly by writing `{{site.data.FILE.ROLE.name}}`, where `FILE` is the file in `_data` that contains the position in question, with no extension (e.g. `committees` for `committees.yml`), and `ROLE` is the variable name of the person that needs to be referenced (e.g. the executive role, the committee contact person, etc.). For example, to refer to the secretary, you would write `{{site.data.committees.secretary.name}}`.
 
-In order to produce the person's name as a hyperlink which leads to their contact information page on the department website (along with appropriate link metatext), use the following code (with 'ROLE' replaced by the variable name):
+LGCU members can be referred to, along with a link to their page on the department website, using the `lingsite` filter, as follows:
 
 ```
-[{{site.data.members.ROLE.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{site.data.members.ROLE.fullname | slugify}} "Department directory entry for {{site.data.members.ROLE.name}}")
+{{ site.data.FILE.ROLE | lingsite }}
+```
+`FILE` is the file in `_data` that contains the position in question, with no extension (e.g. `committees` for `committees.yml`). `ROLE` is the variable name of the person that needs to be referenced (e.g. the executive role, the committee contact person, etc.). For example, to refer to the secretary, you would write `{{ site.data.committees.secretary | lingsite }}`.
 ```
 
-**Note 1**: In this previous example, and all of the examples that follow, we assume you are referring to a graduate student (and thus link to <https://www.linguistics.utoronto.ca/people/directories/graduate-students/blablabla>). If you are referring to faculty or staff, you will need to edit the link accordingly.
-
-**Note 2:** The 'slugify' filter makes text lowercase, and replaces spaces or special characters with '-'; if for some reason it were to stop working, the filters 'downcase' and 'replace: " ", "-"' would collectively perform the same role.
+**Note**: This will not work for faculty/staff. These links are currently hardcoded manually.
 
 ##### Referring to multiple committee members
 
 Many committees have multiple members. If you want to refer to them, you have two options. If you want to print all of them, like on the "committees" page, you can use a for loop, like so:
 
 ```
-{% assign length = site.data.committees.aht.size %}
-{% for member in site.data.committees.aht %} {% if length == site.data.committees.aht.size %}\*{% endif %}{% assign length = length | minus: 1 %}[{{member.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{member.fullname | slugify}} "Department directory entry for {{member.name}}"){% if length != 0 %},{% endif %}{% endfor %}
+{% assign length = site.data.committees.scs.size %}{% for member in site.data.committees.scs %} {% if length == site.data.committees.scs.size %}\*{% endif %}{% assign length = length | minus: 1 %}{{ site.data.committees.scs }}{% if length != 0 %}, {% endif %}{% endfor %}
 ```
 
-In most cases it is best to just refer to the contactperson (who should always be the first person listed in the data file). You can extract that person's entry like so:
+In most cases other than the committee it is best to just refer to the contactperson (who should always be the first person listed in the data file). You can refer to that person with the `first` filter, like so:
 
 ```
-{%- assign contact = site.data.committees.library | first %}
-The catalogue and other materials related to the library are maintained by the [LGCU Library Committee]({{site.base_url}}{% link committees.md%}#library-committee "LGCU Committees Page section on the Library Committee"); contact [{{contact.name}}](https://www.linguistics.utoronto.ca/people/directories/graduate-students/{{contact.fullname | slugify}} "Department directory entry for {{contact.name}}") for more information, or for help with using the library.
+The website is maintained by the [website committee]({{site.base_url}}{% link committees.md%}#twpl-committee "LGCU Committees Page section on the website committee"); contact {{ site.committees.website | first | lingsite }}) for more information or to report an issue.
 ```
 
 ## Accessibility
