@@ -88,7 +88,14 @@ LGCU members can be referred to, along with a link to their page on the departme
 ```
 `FILE` is the file in `_data` that contains the position in question, with no extension (e.g. `committees` for `committees.yml`). `ROLE` is the variable name of the person that needs to be referenced (e.g. the executive role, the committee contact person, etc.). For example, to refer to the secretary, you would write `{{ site.data.committees.secretary | lingsite }}`.
 
-**Note**: This will not work for faculty/staff. These links are currently hardcoded manually.
+You can also refer to faculty/staff this way, but you need to add an additional option to the `lingsite` filter, as below:
+
+```
+{{ site.data.staff.ROLE | lingsite: "staff" }}
+{{ site.data.faculty.ROLE | lingsite: "faculty" }}
+```
+
+There is no need to add the option when referring to graduate students because that is the default.
 
 ##### Referring to multiple committee members
 
