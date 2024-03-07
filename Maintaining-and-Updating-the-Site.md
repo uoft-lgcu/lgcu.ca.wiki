@@ -108,7 +108,7 @@ Many committees have multiple members. If you want to refer to them, you have tw
 In most cases other than the committees page, it is best to just refer to the contactperson (who should always be the first person listed in the data file). You can refer to that person with the `first` filter, like so:
 
 ```
-The website is maintained by the [website committee]({{site.base_url}}{% link committees.md%}#twpl-committee "LGCU Committees Page section on the website committee"); contact {{ site.committees.website | first | lingsite }}) for more information or to report an issue.
+Contact {{ site.committees.website | first | lingsite }}) for more information or to report an issue.
 ```
 
 ## Accessibility
