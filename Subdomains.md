@@ -27,6 +27,6 @@ There are two versions of our registrar's client area, and the steps to access D
 
 ### Editing DNS records
 
-Setting up a subdomain for an LGCU member usually just involves creating a CNAME record pointing to their website, but the instructions differ by hosting provider. For example, Google Sites also requires a TXT record. Each provider should have documentation explaining how this works; ask the member to send this to you so you know what records to enter.
+Setting up a subdomain for an LGCU member usually just involves creating a CNAME record pointing to their website. For example, if Wug Wugson wants the subdomain `wug.lgcu.ca` to point to their GitHub Pages site at `wug.github.io`, you would enter a CNAME record at the address `wug` with the value `wug.github.io`. However, the instructions differ by hosting provider. For example, Google Sites requires a TXT record to verify domain ownership. Each provider should have documentation explaining how this works; ask the member to send this to you so you know what records to enter.
 
 Once you know what records to enter, you can add them using the DNS manager. It is recommended to set a TTL of 300 in case emergency changes are needed.
