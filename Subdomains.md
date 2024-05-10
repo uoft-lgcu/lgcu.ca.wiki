@@ -17,7 +17,7 @@ There are two versions of our registrar's client area, and the steps to access D
 1. Log in to the Client Area at <https://clients.whc.ca>.
 2. Click the "Manage" button next to "lgcu.ca" under Domains.
 3. Click the gear icon at the top right, next to the "Renew" button, then click "Advanced DNS Manager".
-4. Click on the text "Click here" to use the DNS manager.
+4. Ignore the message about hosting and click on the text "Click here" to use the DNS manager.
 
 ### Classic Client Area
 
