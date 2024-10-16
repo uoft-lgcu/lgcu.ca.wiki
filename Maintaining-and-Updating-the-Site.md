@@ -70,6 +70,8 @@ The 'name:' field is filled by the individual's preferred name (this is what wil
 
 To update, replace the existing names with the appropriate LGCU member (roles usually change at the LGCU annual general meeting in the Fall, with some roles changing at the mid-year meeting in the Spring, the secretary should have access to the committee membership list after the meeting, even if the minutes have not been released yet); **do not** modify the variable name (e.g. 'role'), since this will break the link in every page that references that variable, so that people's names don't appear.
 
+If a position is vacant, you can enter `(vacant)` (with the parentheses) to indicate that. A link to the department site will not be created in this case.
+
 #### Referring to people when writing markdown
 
 ##### Referring to positions with a single entry
