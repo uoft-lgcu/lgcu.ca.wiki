@@ -97,6 +97,8 @@ You can also refer to faculty/staff this way, but you need to add an additional 
 
 There is no need to add the option when referring to graduate students because that is the default.
 
+To see the source code for the `lingsite` filter, e.g. if you need to edit it or just want to see how it works, go to [`_plugins/lingsite_filter.rb`](https://github.com/uoft-lgcu/lgcu.ca/blob/main/_plugins/lingsite_filter.rb).
+
 ##### Referring to multiple committee members
 
 Many committees have multiple members. If you want to refer to them, you have two options. If you want to print all of them, like on the "committees" page, you can use a for loop, like so:
