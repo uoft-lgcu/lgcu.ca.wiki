@@ -72,6 +72,24 @@ To update, replace the existing names with the appropriate LGCU member (roles us
 
 If a position is vacant, you can enter `(vacant)` (with the parentheses) to indicate that. A link to the department site will not be created in this case.
 
+Note that there is different syntax in the data file depending on whether the role in question has multiple members, or just one member. Example of multiple members:
+
+```
+tasea:
+  - name: P. One
+    dept_name: Person One
+  - name: Person Two
+```
+
+Example of a single member role:
+
+```
+secretary:
+  name: Just Me
+```
+
+Notice that hyphens are included before `name` when a committee has more than one member. This creates a list. Even if there is currently only one person in a committee, there should always be hyphens so it is clear that it is a list, not a single value.
+
 #### Referring to people when writing markdown
 
 ##### Referring to positions with a single entry
