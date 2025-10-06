@@ -12,6 +12,8 @@ Any member of the website committee with access to the Client Area of our domain
 
 There are two versions of our registrar's client area, and the steps to access DNS management are slightly different depending on which you are using. The Classic Client Area will eventually be phased out at some point, so it is recommended to use the New Client Area, although it is less intuitive to access the DNS manager through the new one.
 
+**As of 2025 the steps to edit the DNS using the New Client Area are not working so you need to use the Classic Client Area.** If the Classic Client Area is phased out it will be necessary to contact customer support to fix this.
+
 ### New Client Area
 
 1. Log in to the Client Area at <https://clients.whc.ca>.
